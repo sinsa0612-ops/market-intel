@@ -4924,14 +4924,105 @@
     "next_due": "2026-12-04",
     "unavailable": ""
   },
-  "thesis_board": [],
+  "thesis_board": [
+    {
+      "label": "AI·반도체 #1",
+      "verdict": "약화",
+      "changed": false,
+      "prev_verdict": "약화",
+      "duration_days": 5,
+      "duration_at_least": false,
+      "basis_date": "2026-11-27",
+      "basis_age_days": 4
+    },
+    {
+      "label": "AI·반도체 #2",
+      "verdict": "유지",
+      "changed": false,
+      "prev_verdict": "유지",
+      "duration_days": null,
+      "duration_at_least": false,
+      "basis_date": "",
+      "basis_age_days": null
+    },
+    {
+      "label": "AI·반도체 #3",
+      "verdict": "유지",
+      "changed": false,
+      "prev_verdict": "유지",
+      "duration_days": null,
+      "duration_at_least": false,
+      "basis_date": "",
+      "basis_age_days": null
+    },
+    {
+      "label": "소비·경기 #1",
+      "verdict": "유지",
+      "changed": false,
+      "prev_verdict": "유지",
+      "duration_days": null,
+      "duration_at_least": false,
+      "basis_date": "",
+      "basis_age_days": null
+    },
+    {
+      "label": "금융·신용 #1",
+      "verdict": "강화",
+      "changed": false,
+      "prev_verdict": "강화",
+      "duration_days": 93,
+      "duration_at_least": true,
+      "basis_date": "2026-11-25",
+      "basis_age_days": 6
+    },
+    {
+      "label": "금융·신용 #2",
+      "verdict": "유지",
+      "changed": false,
+      "prev_verdict": "유지",
+      "duration_days": null,
+      "duration_at_least": false,
+      "basis_date": "",
+      "basis_age_days": null
+    },
+    {
+      "label": "금융·신용 #3",
+      "verdict": "강화",
+      "changed": false,
+      "prev_verdict": "강화",
+      "duration_days": 7,
+      "duration_at_least": false,
+      "basis_date": "2026-11-25",
+      "basis_age_days": 6
+    },
+    {
+      "label": "정책·지정학 #1",
+      "verdict": "약화",
+      "changed": false,
+      "prev_verdict": "약화",
+      "duration_days": 15,
+      "duration_at_least": false,
+      "basis_date": "2026-11-26",
+      "basis_age_days": 5
+    },
+    {
+      "label": "전력·에너지 #1",
+      "verdict": "유지",
+      "changed": false,
+      "prev_verdict": "유지",
+      "duration_days": null,
+      "duration_at_least": false,
+      "basis_date": "",
+      "basis_age_days": null
+    }
+  ],
   "interpretation": {
-    "reading": "",
-    "counter_reading": "",
-    "thesis_impact": "",
-    "next_check": "",
-    "generated_by": "",
-    "generated_at": ""
+    "reading": "최근 KOSPI와 S&P 500이 오르고 SOX도 상승했으며 VIX는 하락해, 위험자산 선호가 넓게 나타난 상황으로 읽힌다(F152, F154, F158, F159). 코스피 상위 종목 표본에서는 외국인이 순매수하고 개인과 기관은 순매도했으며, 삼성전자와 SK하이닉스도 올라 국내 반도체 대형주 중심의 수급이 시장 상승을 지지한 것으로 보인다(F128, F129, F131, F172, F173).",
+    "counter_reading": "반대로 이번 상승은 물가와 산업활동이 동시에 안정된 결과보다 위험자산 선호가 앞선 움직임일 수 있다. 미국 CPI와 PCE, 생산자물가는 직전 관측보다 올랐고 미국 산업생산은 낮아졌으며 하이일드 신용스프레드는 넓어졌다(F4, F14, F15, F12, F3). 미국채 2년물은 정책금리 상단보다 높고 미 10년물 금리는 4.94%이며 달러지수도 올라, 금리와 달러 부담이 시장 상승의 지속성을 약하게 보는 해석도 가능하다(F9, F160, F162).",
+    "thesis_impact": "가설 9건 판정 — 상태가 바뀐 가설 없음. (현재 상태: 강화 2 · 유지 5 · 약화 2 · 무효 0 · 판정 불가 0)\n[AI·반도체 #1] 약화 — ^SOX 60구간 -18.98% vs 기준 ^GSPC -4.81% -> 격차 -14.17%p (조건 <= -10%p 충족) · ^SOX 10구간 -12.56% vs 기준 ^GSPC -3.88% -> 격차 -8.68%p (조건 <= -7.2%p 충족) (진입 2026-11-25 · 지속 5판정일 · 새 관측 3건, 마지막 2026-11-30 · 근거 2026-11-27).\n[AI·반도체 #2] 유지 — 발화 조건 없음(평가 가능 4/4).\n[AI·반도체 #3] 유지 — 발화 조건 없음(평가 가능 4/4).\n[소비·경기 #1] 유지 — 발화 조건 없음(평가 가능 4/4).\n[금융·신용 #1] 강화 — DGS10 value 최신값 4.85 (조건 >= 4.5 충족) (기록 시작 2026-07-30 이전부터 · 지속 93판정일 · 새 관측 69건 이상(그 외 일부 판정일 미상) · 근거 2026-11-25).\n[금융·신용 #2] 유지 — 발화 조건 없음(평가 가능 4/4).\n[금융·신용 #3] 강화 — DFII10 value 최신값 2.73 (조건 >= 1.05 충족) · BAMLH0A0HYM2 value 60구간 전 대비 40.15% (조건 >= 30% 충족) (진입 2026-11-23 · 지속 7판정일 · 새 관측 5건, 마지막 2026-11-30 · 근거 2026-11-25).\n[정책·지정학 #1] 약화 — 731Y001.0000001 value 최신값 1342.7 (조건 <= 1350 충족) (진입 2026-11-11 · 지속 15판정일 · 새 관측 11건, 마지막 2026-11-27 · 근거 2026-11-26).\n[전력·에너지 #1] 유지 — 발화 조건 없음(평가 가능 5/5).\n※ 진입일·지속·새 관측 표시는 2026-08-20 도입. 그 이전 판정의 '강화'는 다른 뜻이다(매일 재충족을 포함). 지속일은 독립 증거의 수가 아니다 — 월간·분기 지표는 다음 발표 전까지 증거 1개다.",
+    "next_check": "다음 미국 CPI 발표에서 미국 CPI가 F4의 337.48을 웃도는지, FOMC 뒤 연방기금금리 상단이 F5의 4.00%보다 높아지는지 확인한다. 동시에 KOSPI가 F152의 5,221.17을 웃돌고 SOX가 F158의 9,186.71을 웃도는지 확인해, 물가와 금리 부담에도 시장 상승이 이어지는지 가른다.\n\n확인 일정: 2026-12-04 Employment Situation(A) · 2026-12-09 FOMC(A) · 가설 재점검 2026-09-01",
+    "generated_by": "ai:gpt:gpt-5.6-luna · interpretation_v4",
+    "generated_at": "2026-12-01T22:37:57+00:00"
   },
   "meta": {
     "generated_by": "reporting/build.py (2A)",
@@ -4944,6 +5035,387 @@
       "schedule_changes": 0,
       "missing": 0,
       "sector_index": 25
+    },
+    "interpretation": {
+      "checks": [
+        {
+          "id": "c1",
+          "kind": "threshold",
+          "subject": "CPIAUCSL",
+          "metric": "value",
+          "op": ">",
+          "value": 337.48,
+          "lookback": null,
+          "benchmark": null,
+          "direction": null,
+          "periods": null,
+          "days": null,
+          "why": "미국 CPI가 F4의 337.48을 웃도는지 확인"
+        },
+        {
+          "id": "c2",
+          "kind": "threshold",
+          "subject": "DFEDTARU",
+          "metric": "value",
+          "op": ">",
+          "value": 4.0,
+          "lookback": null,
+          "benchmark": null,
+          "direction": null,
+          "periods": null,
+          "days": null,
+          "why": "연방기금금리 상단이 F5의 4.00%보다 높은지 확인"
+        },
+        {
+          "id": "c3",
+          "kind": "threshold",
+          "subject": "^KS11",
+          "metric": "price_close",
+          "op": ">",
+          "value": 5221.17,
+          "lookback": null,
+          "benchmark": null,
+          "direction": null,
+          "periods": null,
+          "days": null,
+          "why": "KOSPI가 F152의 5,221.17을 웃도는지 확인"
+        },
+        {
+          "id": "c4",
+          "kind": "threshold",
+          "subject": "^SOX",
+          "metric": "price_close",
+          "op": ">",
+          "value": 9186.71,
+          "lookback": null,
+          "benchmark": null,
+          "direction": null,
+          "periods": null,
+          "days": null,
+          "why": "SOX가 F158의 9,186.71을 웃도는지 확인"
+        }
+      ],
+      "engine_version": "2b.2",
+      "status": "ok",
+      "model": "gpt:gpt-5.6-luna",
+      "prompt_version": "interpretation_v4",
+      "prompt_sha256": "5b6fcb19dbe091720c7feaa8a7fec1caec36134ae4f3da83632d9e9b08a8ec01",
+      "generated_at": "2026-12-01T22:37:57+00:00",
+      "elapsed_ms": 465262,
+      "attempts": 1,
+      "fields": {
+        "reading": "ok",
+        "counter_reading": "ok",
+        "thesis_impact": "rules",
+        "next_check": "ok"
+      },
+      "violations": {},
+      "evidence": [
+        [
+          "F3",
+          "fred:BAMLH0A0HYM2:value:20261126",
+          1
+        ],
+        [
+          "F4",
+          "fred:CPIAUCSL:value:20261001",
+          1
+        ],
+        [
+          "F5",
+          "fred:DFEDTARU:value:20261129",
+          1
+        ],
+        [
+          "F9",
+          "fred:DGS2:value:20261125",
+          1
+        ],
+        [
+          "F12",
+          "fred:INDPRO:value:20261001",
+          2
+        ],
+        [
+          "F14",
+          "fred:PCEPI:value:20261001",
+          1
+        ],
+        [
+          "F15",
+          "fred:PPIFIS:value:20261001",
+          1
+        ],
+        [
+          "F152",
+          "yfinance:^KS11:price_close:20261130",
+          1
+        ],
+        [
+          "F154",
+          "yfinance:^GSPC:price_close:20261127",
+          1
+        ],
+        [
+          "F158",
+          "yfinance:^SOX:price_close:20261127",
+          2
+        ],
+        [
+          "F159",
+          "yfinance:^VIX:price_close:20261127",
+          1
+        ],
+        [
+          "F160",
+          "yfinance:^TNX:price_close:20261127",
+          1
+        ],
+        [
+          "F162",
+          "yfinance:DX-Y.NYB:price_close:20261127",
+          3
+        ],
+        [
+          "F172",
+          "yfinance:005930.KS:price_close:20261130",
+          1
+        ],
+        [
+          "F173",
+          "yfinance:000660.KS:price_close:20261127",
+          1
+        ]
+      ],
+      "evidence_unresolved": [
+        "F128",
+        "F129",
+        "F131"
+      ],
+      "digest_truncated": false,
+      "facts_sha256": "9ab7f29ca379eba044d59c9cc1baaa7eb6f2cdcba9aa730b1e969ed53f78cfb6",
+      "text": {
+        "reading": "최근 KOSPI와 S&P 500이 오르고 SOX도 상승했으며 VIX는 하락해, 위험자산 선호가 넓게 나타난 상황으로 읽힌다(F152, F154, F158, F159). 코스피 상위 종목 표본에서는 외국인이 순매수하고 개인과 기관은 순매도했으며, 삼성전자와 SK하이닉스도 올라 국내 반도체 대형주 중심의 수급이 시장 상승을 지지한 것으로 보인다(F128, F129, F131, F172, F173).",
+        "counter_reading": "반대로 이번 상승은 물가와 산업활동이 동시에 안정된 결과보다 위험자산 선호가 앞선 움직임일 수 있다. 미국 CPI와 PCE, 생산자물가는 직전 관측보다 올랐고 미국 산업생산은 낮아졌으며 하이일드 신용스프레드는 넓어졌다(F4, F14, F15, F12, F3). 미국채 2년물은 정책금리 상단보다 높고 미 10년물 금리는 4.94%이며 달러지수도 올라, 금리와 달러 부담이 시장 상승의 지속성을 약하게 보는 해석도 가능하다(F9, F160, F162).",
+        "thesis_impact": "가설 9건 판정 — 상태가 바뀐 가설 없음. (현재 상태: 강화 2 · 유지 5 · 약화 2 · 무효 0 · 판정 불가 0)\n[AI·반도체 #1] 약화 — ^SOX 60구간 -18.98% vs 기준 ^GSPC -4.81% -> 격차 -14.17%p (조건 <= -10%p 충족) · ^SOX 10구간 -12.56% vs 기준 ^GSPC -3.88% -> 격차 -8.68%p (조건 <= -7.2%p 충족) (진입 2026-11-25 · 지속 5판정일 · 새 관측 3건, 마지막 2026-11-30 · 근거 2026-11-27).\n[AI·반도체 #2] 유지 — 발화 조건 없음(평가 가능 4/4).\n[AI·반도체 #3] 유지 — 발화 조건 없음(평가 가능 4/4).\n[소비·경기 #1] 유지 — 발화 조건 없음(평가 가능 4/4).\n[금융·신용 #1] 강화 — DGS10 value 최신값 4.85 (조건 >= 4.5 충족) (기록 시작 2026-07-30 이전부터 · 지속 93판정일 · 새 관측 69건 이상(그 외 일부 판정일 미상) · 근거 2026-11-25).\n[금융·신용 #2] 유지 — 발화 조건 없음(평가 가능 4/4).\n[금융·신용 #3] 강화 — DFII10 value 최신값 2.73 (조건 >= 1.05 충족) · BAMLH0A0HYM2 value 60구간 전 대비 40.15% (조건 >= 30% 충족) (진입 2026-11-23 · 지속 7판정일 · 새 관측 5건, 마지막 2026-11-30 · 근거 2026-11-25).\n[정책·지정학 #1] 약화 — 731Y001.0000001 value 최신값 1342.7 (조건 <= 1350 충족) (진입 2026-11-11 · 지속 15판정일 · 새 관측 11건, 마지막 2026-11-27 · 근거 2026-11-26).\n[전력·에너지 #1] 유지 — 발화 조건 없음(평가 가능 5/5).\n※ 진입일·지속·새 관측 표시는 2026-08-20 도입. 그 이전 판정의 '강화'는 다른 뜻이다(매일 재충족을 포함). 지속일은 독립 증거의 수가 아니다 — 월간·분기 지표는 다음 발표 전까지 증거 1개다.",
+        "next_check": "다음 미국 CPI 발표에서 미국 CPI가 F4의 337.48을 웃도는지, FOMC 뒤 연방기금금리 상단이 F5의 4.00%보다 높아지는지 확인한다. 동시에 KOSPI가 F152의 5,221.17을 웃돌고 SOX가 F158의 9,186.71을 웃도는지 확인해, 물가와 금리 부담에도 시장 상승이 이어지는지 가른다.\n\n확인 일정: 2026-12-04 Employment Situation(A) · 2026-12-09 FOMC(A) · 가설 재점검 2026-09-01",
+        "generated_by": "ai:gpt:gpt-5.6-luna · interpretation_v4",
+        "generated_at": "2026-12-01T22:37:57+00:00"
+      },
+      "restorable_meta": {
+        "checks": [
+          {
+            "id": "c1",
+            "kind": "threshold",
+            "subject": "CPIAUCSL",
+            "metric": "value",
+            "op": ">",
+            "value": 337.48,
+            "lookback": null,
+            "benchmark": null,
+            "direction": null,
+            "periods": null,
+            "days": null,
+            "why": "미국 CPI가 F4의 337.48을 웃도는지 확인"
+          },
+          {
+            "id": "c2",
+            "kind": "threshold",
+            "subject": "DFEDTARU",
+            "metric": "value",
+            "op": ">",
+            "value": 4.0,
+            "lookback": null,
+            "benchmark": null,
+            "direction": null,
+            "periods": null,
+            "days": null,
+            "why": "연방기금금리 상단이 F5의 4.00%보다 높은지 확인"
+          },
+          {
+            "id": "c3",
+            "kind": "threshold",
+            "subject": "^KS11",
+            "metric": "price_close",
+            "op": ">",
+            "value": 5221.17,
+            "lookback": null,
+            "benchmark": null,
+            "direction": null,
+            "periods": null,
+            "days": null,
+            "why": "KOSPI가 F152의 5,221.17을 웃도는지 확인"
+          },
+          {
+            "id": "c4",
+            "kind": "threshold",
+            "subject": "^SOX",
+            "metric": "price_close",
+            "op": ">",
+            "value": 9186.71,
+            "lookback": null,
+            "benchmark": null,
+            "direction": null,
+            "periods": null,
+            "days": null,
+            "why": "SOX가 F158의 9,186.71을 웃도는지 확인"
+          }
+        ],
+        "engine_version": "2b.2",
+        "status": "ok",
+        "model": "gpt:gpt-5.6-luna",
+        "prompt_version": "interpretation_v4",
+        "prompt_sha256": "5b6fcb19dbe091720c7feaa8a7fec1caec36134ae4f3da83632d9e9b08a8ec01",
+        "generated_at": "2026-12-01T22:37:57+00:00",
+        "elapsed_ms": 465262,
+        "attempts": 1,
+        "fields": {
+          "reading": "ok",
+          "counter_reading": "ok",
+          "thesis_impact": "rules",
+          "next_check": "ok"
+        },
+        "violations": {},
+        "evidence": [
+          [
+            "F3",
+            "fred:BAMLH0A0HYM2:value:20261126",
+            1
+          ],
+          [
+            "F4",
+            "fred:CPIAUCSL:value:20261001",
+            1
+          ],
+          [
+            "F5",
+            "fred:DFEDTARU:value:20261129",
+            1
+          ],
+          [
+            "F9",
+            "fred:DGS2:value:20261125",
+            1
+          ],
+          [
+            "F12",
+            "fred:INDPRO:value:20261001",
+            2
+          ],
+          [
+            "F14",
+            "fred:PCEPI:value:20261001",
+            1
+          ],
+          [
+            "F15",
+            "fred:PPIFIS:value:20261001",
+            1
+          ],
+          [
+            "F152",
+            "yfinance:^KS11:price_close:20261130",
+            1
+          ],
+          [
+            "F154",
+            "yfinance:^GSPC:price_close:20261127",
+            1
+          ],
+          [
+            "F158",
+            "yfinance:^SOX:price_close:20261127",
+            2
+          ],
+          [
+            "F159",
+            "yfinance:^VIX:price_close:20261127",
+            1
+          ],
+          [
+            "F160",
+            "yfinance:^TNX:price_close:20261127",
+            1
+          ],
+          [
+            "F162",
+            "yfinance:DX-Y.NYB:price_close:20261127",
+            3
+          ],
+          [
+            "F172",
+            "yfinance:005930.KS:price_close:20261130",
+            1
+          ],
+          [
+            "F173",
+            "yfinance:000660.KS:price_close:20261127",
+            1
+          ]
+        ],
+        "evidence_unresolved": [
+          "F128",
+          "F129",
+          "F131"
+        ],
+        "digest_truncated": false,
+        "facts_sha256": "9ab7f29ca379eba044d59c9cc1baaa7eb6f2cdcba9aa730b1e969ed53f78cfb6",
+        "text": {
+          "reading": "최근 KOSPI와 S&P 500이 오르고 SOX도 상승했으며 VIX는 하락해, 위험자산 선호가 넓게 나타난 상황으로 읽힌다(F152, F154, F158, F159). 코스피 상위 종목 표본에서는 외국인이 순매수하고 개인과 기관은 순매도했으며, 삼성전자와 SK하이닉스도 올라 국내 반도체 대형주 중심의 수급이 시장 상승을 지지한 것으로 보인다(F128, F129, F131, F172, F173).",
+          "counter_reading": "반대로 이번 상승은 물가와 산업활동이 동시에 안정된 결과보다 위험자산 선호가 앞선 움직임일 수 있다. 미국 CPI와 PCE, 생산자물가는 직전 관측보다 올랐고 미국 산업생산은 낮아졌으며 하이일드 신용스프레드는 넓어졌다(F4, F14, F15, F12, F3). 미국채 2년물은 정책금리 상단보다 높고 미 10년물 금리는 4.94%이며 달러지수도 올라, 금리와 달러 부담이 시장 상승의 지속성을 약하게 보는 해석도 가능하다(F9, F160, F162).",
+          "thesis_impact": "가설 9건 판정 — 상태가 바뀐 가설 없음. (현재 상태: 강화 2 · 유지 5 · 약화 2 · 무효 0 · 판정 불가 0)\n[AI·반도체 #1] 약화 — ^SOX 60구간 -18.98% vs 기준 ^GSPC -4.81% -> 격차 -14.17%p (조건 <= -10%p 충족) · ^SOX 10구간 -12.56% vs 기준 ^GSPC -3.88% -> 격차 -8.68%p (조건 <= -7.2%p 충족) (진입 2026-11-25 · 지속 5판정일 · 새 관측 3건, 마지막 2026-11-30 · 근거 2026-11-27).\n[AI·반도체 #2] 유지 — 발화 조건 없음(평가 가능 4/4).\n[AI·반도체 #3] 유지 — 발화 조건 없음(평가 가능 4/4).\n[소비·경기 #1] 유지 — 발화 조건 없음(평가 가능 4/4).\n[금융·신용 #1] 강화 — DGS10 value 최신값 4.85 (조건 >= 4.5 충족) (기록 시작 2026-07-30 이전부터 · 지속 93판정일 · 새 관측 69건 이상(그 외 일부 판정일 미상) · 근거 2026-11-25).\n[금융·신용 #2] 유지 — 발화 조건 없음(평가 가능 4/4).\n[금융·신용 #3] 강화 — DFII10 value 최신값 2.73 (조건 >= 1.05 충족) · BAMLH0A0HYM2 value 60구간 전 대비 40.15% (조건 >= 30% 충족) (진입 2026-11-23 · 지속 7판정일 · 새 관측 5건, 마지막 2026-11-30 · 근거 2026-11-25).\n[정책·지정학 #1] 약화 — 731Y001.0000001 value 최신값 1342.7 (조건 <= 1350 충족) (진입 2026-11-11 · 지속 15판정일 · 새 관측 11건, 마지막 2026-11-27 · 근거 2026-11-26).\n[전력·에너지 #1] 유지 — 발화 조건 없음(평가 가능 5/5).\n※ 진입일·지속·새 관측 표시는 2026-08-20 도입. 그 이전 판정의 '강화'는 다른 뜻이다(매일 재충족을 포함). 지속일은 독립 증거의 수가 아니다 — 월간·분기 지표는 다음 발표 전까지 증거 1개다.",
+          "next_check": "다음 미국 CPI 발표에서 미국 CPI가 F4의 337.48을 웃도는지, FOMC 뒤 연방기금금리 상단이 F5의 4.00%보다 높아지는지 확인한다. 동시에 KOSPI가 F152의 5,221.17을 웃돌고 SOX가 F158의 9,186.71을 웃도는지 확인해, 물가와 금리 부담에도 시장 상승이 이어지는지 가른다.\n\n확인 일정: 2026-12-04 Employment Situation(A) · 2026-12-09 FOMC(A) · 가설 재점검 2026-09-01",
+          "generated_by": "ai:gpt:gpt-5.6-luna · interpretation_v4",
+          "generated_at": "2026-12-01T22:37:57+00:00"
+        }
+      },
+      "thesis_reviews": [
+        {
+          "thesis_id": "ai_semi_1",
+          "verdict": "약화",
+          "changed": false
+        },
+        {
+          "thesis_id": "ai_semi_2",
+          "verdict": "유지",
+          "changed": false
+        },
+        {
+          "thesis_id": "ai_semi_3",
+          "verdict": "유지",
+          "changed": false
+        },
+        {
+          "thesis_id": "consumer_cycle_1",
+          "verdict": "유지",
+          "changed": false
+        },
+        {
+          "thesis_id": "fin_credit_1",
+          "verdict": "강화",
+          "changed": false
+        },
+        {
+          "thesis_id": "fin_credit_2",
+          "verdict": "유지",
+          "changed": false
+        },
+        {
+          "thesis_id": "fin_credit_3",
+          "verdict": "강화",
+          "changed": false
+        },
+        {
+          "thesis_id": "policy_geo_1",
+          "verdict": "약화",
+          "changed": false
+        },
+        {
+          "thesis_id": "power_energy_1",
+          "verdict": "유지",
+          "changed": false
+        }
+      ]
     }
   }
 }
